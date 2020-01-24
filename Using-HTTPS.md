@@ -10,3 +10,7 @@ Then move the httpd_server.pem file that's been created to the main Indigo direc
 This certificate will expire in one year, and will need to be recreated before then.
 
 This is a self-signed certificate, and some clients/services may not work with it.  If you try to test your webhooks from a browser, you will get a warning.  If you use curl in Terminal for testing, you will need to use the '-k' option to suppress the error message.
+
+## Let's Encrypt Certificate
+
+[Let's Encrypt](https://letsencrypt.org) provides "real" certificates for free, but they need to be renewed every three months.  That process can be automated, but initial setup is more complicated.
